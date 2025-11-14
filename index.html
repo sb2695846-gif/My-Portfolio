@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sidra Batool Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+  <div class="logo">Sidra Portfolio</div>
+  <button id="modeBtn" class="mode-btn">🌙</button>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+    <!-- HERO SECTION -->
+    <section class="hero fade-in">
+        <div class="hero-text slide-up">
+            <h1>Hi, I'm <span>Sidra Batool</span></h1>
+            <h3>Web Development Student</h3>
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn2">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-img zoom-in">
+            <div class="circle"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about slide-up">
+        <h2>About Me</h2>
+        <p>
+            I am Sidra Batool, a student of ICS and currently learning Web Development.
+            I study at Government Graduate College for Women, Sahiwal.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills slide-up">
+        <h2>My Skills</h2>
+        <div class="skill-boxes">
+            <div class="box glow">HTML</div>
+            <div class="box glow">CSS</div>
+            <div class="box glow">JavaScript</div>
+            <div class="box glow">Figma</div>
+            <div class="box glow">Tailwind</div>
+            <div class="box glow">Communication</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects slide-up">
+        <h2>My Projects</h2>
+        <div class="project-cards">
+            <div class="card glow">Coming Soon</div>
+            <div class="card glow">Coming Soon</div>
+            <div class="card glow">Coming Soon</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact slide-up">
+        <h2>Contact Me</h2>
+        <p>Email: <b> sb2695846@gmail.com </b></p>
+
+        <div class="fake-form">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <button>Send</button>
+        </div>
+    </section>
+    <script>
+  const ham = document.querySelector('.hamburger');
+  const nav = document.querySelector('.nav-links');
+
+  ham.addEventListener('click', ()=>{
+      nav.classList.toggle('show');
+  });
+</script>
+<script>
+const modeBtn = document.getElementById("modeBtn");
+const body = document.body;
+
+modeBtn.addEventListener("click", () => {
+    body.classList.toggle("dark");
+    
+    if(body.classList.contains("dark")){
+        modeBtn.textContent = "☀️";
+    } else {
+        modeBtn.textContent = "🌙";
+    }
+});
+</script>
+
+</body>
+</html>
