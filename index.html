@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sidra Batool Portfolio</title>
     <link rel="stylesheet" href="style.css" />
-</head>
-
-<body>
-    <nav class="navbar">
+  <nav class="navbar">
   <div class="logo">Sidra Portfolio</div>
-  <button id="modeBtn" class="mode-btn">🌙</button>
+ <div class="theme-toggle" onclick="toggleTheme()">
+    <img id="theme-icon" 
+         src="https://cdn-icons-png.flaticon.com/512/702/702814.png" 
+         alt="toggle">
+</div>
+ <!--- <button id="modeBtn" class="mode-btn">🌙</button> -->
 
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
@@ -31,8 +33,10 @@
         <div class="hero-text slide-up">
             <h1>Hi, I'm <span>Sidra Batool</span></h1>
             <h3>Web Development Student</h3>
-            <div class="buttons">
-                <a href="#projects" class="btn">View Projects</a>
+            <div>
+
+            </div>
+              <a href="" class="btn">View Projects</a>
                 <a href="#contact" class="btn2">Contact Me</a>
             </div>
         </div>
@@ -94,18 +98,18 @@
   });
 </script>
 <script>
-const modeBtn = document.getElementById("modeBtn");
-const body = document.body;
+    function toggleTheme() {
+    const body = document.body;
+    const icon = document.getElementById("theme-icon");
 
-modeBtn.addEventListener("click", () => {
-    body.classList.toggle("dark");
-    
-    if(body.classList.contains("dark")){
-        modeBtn.textContent = "☀️";
+    body.classList.toggle("dark-mode");
+
+    if (body.classList.contains("dark-mode")) {
+        icon.src = "https://cdn-icons-png.flaticon.com/512/702/702797.png"; // moon + stars
     } else {
-        modeBtn.textContent = "🌙";
+        icon.src = "https://cdn-icons-png.flaticon.com/512/702/702814.png"; // sun icon
     }
-});
+}
 </script>
 
 </body>

@@ -367,3 +367,24 @@ button:hover{
 .dark a{
     color: #ff9aff;
 }
+/* Toggle Button */
+.theme-toggle img {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle img:hover {
+    transform: scale(1.1);
+}
+
+/* Dark Mode Colors */
+.dark-mode {
+    background: #0e0e1f;
+    color: white;
+}
+
+.dark-mode section {
+    background: rgba(255,255,255,0.05) !important;
+}
